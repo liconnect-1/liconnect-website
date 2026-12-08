@@ -4,11 +4,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="合同会社Liconnect。通信業界を通じて人と企業をつなぎ、未来を作る会社です。">
+  <meta name="description" content="Liconnectは札幌を拠点に、携帯電話・スマートフォンの販売支援、販売促進、店舗運営サポートを行う合同会社です。採用情報も掲載しています。">
   <meta name="google-site-verification" content="google8df39c99926f3f64">
-  <title>合同会社Liconnect｜人と企業をつなぎ、未来を作る</title>
-  <title>Liconnect｜札幌の携帯販売・販売支援・人材ソリューション</title>
- <meta name="description" content="Liconnectは「人と企業をつなぎ、未来を作る」を理念に、営業支援、販売促進、イベントスタッフ手配、人材ソリューションなどを行う会社です。">
+  <title>合同会社Liconnect｜札幌の携帯販売・販売支援・採用情報</title>
   <style>
     * {
       box-sizing: border-box;
@@ -72,7 +70,7 @@
     rgba(16, 24, 32, 0.85),
     rgba(16, 24, 32, 0.30)
   ),
-  url("main-visual.jpg") center / cover no-repeat;
+  url("main-visual.jpg ") center / cover no-repeat;
     }
 
     .eyebrow {
@@ -186,6 +184,57 @@
       font-size: 13px;
     }
 
+    .recruit-inner {
+      max-width: 980px;
+      margin: 0 auto;
+    }
+
+    .recruit .recruit-lead {
+      max-width: 760px;
+      margin-bottom: 28px;
+    }
+
+    .recruit-details {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin: 28px 0;
+    }
+
+    .recruit-detail {
+      padding: 18px;
+      border: 1px solid rgba(255,255,255,.22);
+      border-radius: 8px;
+      background: rgba(255,255,255,.06);
+    }
+
+    .recruit-detail h3 { margin: 0 0 8px; font-size: 16px; color: #55d7c0; }
+    .recruit-detail p { margin: 0; font-size: 14px; }
+
+    .application-box {
+      margin-top: 38px;
+      padding: 28px;
+      border-radius: 10px;
+      background: #fff;
+      color: #17232d;
+    }
+
+    .application-box h3 { margin-top: 0; font-size: 24px; }
+    .application-note { color: #586671 !important; font-size: 13px; }
+    .application-form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    .form-field { display: flex; flex-direction: column; gap: 6px; }
+    .form-field.full { grid-column: 1 / -1; }
+    .form-field label { font-weight: bold; font-size: 14px; }
+    .form-field input, .form-field select, .form-field textarea {
+      width: 100%; padding: 12px; border: 1px solid #cbd5da; border-radius: 5px;
+      font: inherit; color: #17232d; background: #fff;
+    }
+    .form-field textarea { min-height: 130px; resize: vertical; }
+    .required { color: #c0392b; font-size: 12px; margin-left: 5px; }
+    .application-form .button { border: 0; cursor: pointer; font: inherit; }
+    .application-form .consent { display: flex; flex-direction: row; align-items: flex-start; gap: 9px; font-size: 13px; }
+    .application-form .consent input { width: auto; margin-top: 6px; }
+
     @media (max-width: 700px) {
       header {
         height: auto;
@@ -230,6 +279,12 @@
       .cards {
         grid-template-columns: 1fr;
       }
+
+      .recruit-details, .application-form {
+        grid-template-columns: 1fr;
+      }
+      .application-box { padding: 20px 16px; }
+      .form-field.full { grid-column: auto; }
 
       .company-info th,
       .company-info td {
@@ -457,7 +512,6 @@ section {
 }
 
     }
-
     /* ===== フッター・SNSアイコン ===== */
     .site-footer {
       padding: 36px 8% 24px;
@@ -581,12 +635,84 @@ section {
     </section>
 
     <section class="section recruit" id="recruit">
-      <span class="section-label">RECRUIT</span>
-      <h2>一緒に未来を作る仲間へ。</h2>
-      <p>
-        通信業界の仕事を通じて、ともに成長できる仲間を目指しています。
-      </p>
-      <p>採用に関する詳細は、準備ができ次第掲載します。</p>
+      <div class="recruit-inner">
+        <span class="section-label">RECRUIT</span>
+        <h2>採用情報｜一緒に未来を作る仲間へ。</h2>
+        <p class="recruit-lead">
+          合同会社Liconnectでは、携帯ショップや家電量販店などで活躍する携帯キャリア販売スタッフを募集しています。
+          人と接することが好きな方、新しい知識を身につけながら成長したい方を歓迎します。
+        </p>
+
+        <div class="recruit-details">
+          <div class="recruit-detail">
+            <h3>募集職種</h3>
+            <p>携帯キャリア販売スタッフ／通信・販売エリア全般</p>
+          </div>
+          <div class="recruit-detail">
+            <h3>雇用形態</h3>
+            <p>正社員</p>
+          </div>
+          <div class="recruit-detail">
+            <h3>給与</h3>
+            <p>月給232,000円〜385,000円<br>※経験・能力・配属先等を踏まえ、詳細は選考時にご案内します。</p>
+          </div>
+          <div class="recruit-detail">
+            <h3>勤務地</h3>
+            <p>北海道内の携帯ショップ・家電量販店等<br>※具体的な勤務地は配属先によります。</p>
+          </div>
+          <div class="recruit-detail">
+            <h3>仕事内容</h3>
+            <p>スマートフォン・タブレットの販売、料金プランやインターネット回線・オプションのご案内、お客様対応、契約手続き、売り場管理、販促活動など。</p>
+          </div>
+          <div class="recruit-detail">
+            <h3>勤務時間・休日</h3>
+            <p>勤務時間・休日は配属先のシフトおよび勤務条件によります。応募時または面接時に詳細をご案内します。</p>
+          </div>
+        </div>
+
+        <h3>こんな方を歓迎します</h3>
+        <p>・人とコミュニケーションを取ることが好きな方<br>・接客や販売の仕事に興味がある方<br>・相手の立場に立って丁寧に対応できる方<br>・新しい知識やスキルを身につけたい方<br>・チームで協力して仕事に取り組める方</p>
+
+        <div class="application-box" id="application">
+          <h3>応募フォーム</h3>
+          <p class="application-note">以下の項目を入力して送信してください。必須項目には「必須」と表示しています。送信後、初回のみFormSubmitから届く認証メールの確認が必要です。</p>
+          <form class="application-form" action="https://formsubmit.co/liconec.moto@gmail.com" method="POST">
+            <input type="hidden" name="_subject" value="【Liconnect】採用応募が届きました">
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_captcha" value="true">
+            <div class="form-field">
+              <label for="app-name">氏名<span class="required">必須</span></label>
+              <input id="app-name" type="text" name="氏名" autocomplete="name" required>
+            </div>
+            <div class="form-field">
+              <label for="app-kana">フリガナ<span class="required">必須</span></label>
+              <input id="app-kana" type="text" name="フリガナ" required>
+            </div>
+            <div class="form-field">
+              <label for="app-email">メールアドレス<span class="required">必須</span></label>
+              <input id="app-email" type="email" name="メールアドレス" autocomplete="email" required>
+            </div>
+            <div class="form-field">
+              <label for="app-phone">電話番号<span class="required">必須</span></label>
+              <input id="app-phone" type="tel" name="電話番号" autocomplete="tel" required>
+            </div>
+            <div class="form-field full">
+              <label for="app-location">希望勤務地</label>
+              <input id="app-location" type="text" name="希望勤務地" placeholder="例：札幌市内／北海道内で相談希望">
+            </div>
+            <div class="form-field full">
+              <label for="app-message">志望動機・ご質問など</label>
+              <textarea id="app-message" name="志望動機・質問" placeholder="ご自由にご記入ください"></textarea>
+            </div>
+            <div class="form-field full">
+              <label class="consent"><input type="checkbox" name="個人情報の取扱いへの同意" value="同意する" required>応募にあたり、入力した個人情報を採用選考および応募者への連絡に利用することに同意します。<span class="required">必須</span></label>
+            </div>
+            <div class="form-field full">
+              <button class="button" type="submit">応募メールを送信する　→</button>
+            </div>
+          </form>
+        </div>
+      </div>
     </section>
 
     <section class="section" id="company">
